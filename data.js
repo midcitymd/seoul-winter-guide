@@ -389,6 +389,7 @@ window.SITE_DATA = {
 ],
 "bosingak": {
   "id": "bosingak", "category": "newyear", "visible": true,
+  "image": "assets/bosingak-poster.jpg",
   "coordinates": "37.5699,126.9834",
   "query": "Bosingak Pavilion Seoul",
   "korean": "보신각 · 서울 종로구 종로 54",
