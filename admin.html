@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>관리자 · 서울 겨울 가이드</title>
+<style>
+:root{--navy:#152841;--cream:#ffeed2;--gold:#ecce98;--paper:#fbf7ef;--line:#d7dbe0;--muted:#505d6e}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;background:var(--paper);color:#192c45;font-size:15px;line-height:1.5}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:var(--cream);padding:14px 20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+header h1{font-size:17px;margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+button{font:inherit;border:1px solid #a6b4c5;background:#fff;color:#192c45;border-radius:4px;padding:9px 14px;cursor:pointer;min-height:40px}
+button.primary{background:var(--gold);border-color:var(--gold);color:var(--navy);font-weight:700}
+main{max-width:1100px;margin:0 auto;padding:20px}
+.help{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);padding:14px 18px;border-radius:4px;margin-bottom:20px}
+.help ol{margin:6px 0 0;padding-left:20px}
+nav.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+nav.tabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lang-pick{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-bottom:16px;font-size:14px}
+.lang-pick label{display:flex;gap:4px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:4px;padding:6px 10px}
+details.item{background:#fff;border:1px solid var(--line);border-radius:6px;margin-bottom:12px}
+details.item>summary{cursor:pointer;padding:14px 16px;font-weight:700;display:flex;gap:10px;align-items:center}
+details.item>summary .hidden-badge{font-size:12px;background:#f3d8d8;color:#6b1f1f;border-radius:3px;padding:2px 6px;font-weight:600}
+.body{padding:4px 16px 16px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:8px 0;border-bottom:1px dashed #e5e8ec;align-items:start}
+.row>span{font-size:13px;color:var(--muted);padding-top:8px;word-break:break-all}
+.row .langs{display:grid;gap:6px}
+.row .lang{display:grid;grid-template-columns:54px 1fr;gap:6px;align-items:start}
+.row .lang b{font-size:12px;color:var(--muted);padding-top:8px}
+textarea,input[type=text]{width:100%;font:inherit;font-size:14px;padding:7px 9px;border:1px solid #c5ced9;border-radius:4px;background:#fffdf8}
+textarea{resize:vertical;min-height:38px}
+.check{display:flex;gap:8px;align-items:center;padding:10px 0;font-weight:600}
+.note{font-size:13px;color:var(--muted)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:4px;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1}
+@media(max-width:700px){.row{grid-template-columns:1fr}.row>span{padding-top:0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>서울 겨울 가이드 · 관리자</h1>
+  <div class="actions">
+    <button type="button" id="preview">미리보기</button>
+    <button type="button" class="primary" id="download">data.js 내려받기</button>
+  </div>
+</header>
+<main>
+  <div class="help">
+    <strong>고치는 순서</strong>
+    <ol>
+      <li>아래에서 문구를 고치거나, 행사를 숨기거나(체크 해제) 다시 보이게 하세요.</li>
+      <li><b>미리보기</b>로 손님 화면을 확인하세요. 미리보기는 이 브라우저에서만 보여요.</li>
+      <li><b>data.js 내려받기</b>를 누르고, GitHub 레포에서 <b>Add file → Upload files</b>로 내려받은 data.js를 올리고 <b>Commit changes</b>를 누르세요. 1~2분 뒤 사이트에 반영돼요.</li>
+    </ol>
+    <p class="note">줄바꿈은 입력칸에서 Enter로 넣으면 그대로 보여요. 이 페이지에서 고친 내용은 내려받아 올리기 전까지 손님 화면에 반영되지 않아요.</p>
+  </div>
+  <div class="lang-pick" id="lang-pick"><span class="note">보이는 언어:</span></div>
+  <nav class="tabs" id="tabs"></nav>
+  <div id="panel"></div>
+</main>
+<div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script>
+const LANGS=[['ko','한국어'],['en','English'],['ja','日本語'],['zh-Hans','简体'],['zh-Hant','繁體']];
+const DRAFT_KEY='midcity-admin-draft';
+let data;
+try{data=JSON.parse(localStorage.getItem(DRAFT_KEY))}catch{}
+if(data&&JSON.stringify(data)!==JSON.stringify(window.SITE_DATA)&&!confirm('이 브라우저에 저장된, 아직 올리지 않은 수정 내용이 있어요. 이어서 고칠까요?\n(취소를 누르면 지금 사이트의 내용으로 새로 시작해요)'))data=null;
+data=data||JSON.parse(JSON.stringify(window.SITE_DATA));
+let shown=new Set(['ko','en']);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const save=()=>{try{localStorage.setItem(DRAFT_KEY,JSON.stringify(data))}catch{}};
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)};
+
+const FIELD_NAMES={tag:'카드 위 라벨',area:'지역',title:'행사 이름',description:'소개',date:'카드 날짜',time:'카드 시간',fullDate:'상세 기간',fullTime:'상세 시간',venue:'장소',fee:'이용 안내',tip:'팁'};
+const BASIC_NAMES={visible:'손님 화면에 보이기',image:'이미지 경로',source:'공식 안내 링크',korean:'한글 주소 (택시용)',addressEn:'영문 주소',query:'구글지도 검색어',coordinates:'좌표 (위도,경도)',bg:'카드 배경색'};
+
+function langRows(obj){
+  const keys=[...new Set(LANGS.flatMap(([l])=>Object.keys(obj[l]||{})))];
+  return keys.map(k=>`<div class="row"><span>${esc(FIELD_NAMES[k]||k)}</span><div class="langs">${LANGS.filter(([l])=>shown.has(l)).map(([l,n])=>`<label class="lang"><b>${n}</b><textarea data-lang="${l}" data-key="${esc(k)}" rows="${String(obj[l]?.[k]||'').length>60||String(obj[l]?.[k]||'').includes('\n')?3:1}">${esc(obj[l]?.[k]??'')}</textarea></label>`).join('')}</div></div>`).join('');
+}
+function basicRows(obj){
+  return `<label class="check"><input type="checkbox" data-basic="visible" ${obj.visible?'checked':''}> ${BASIC_NAMES.visible}</label>`+
+    ['image','source','korean','addressEn','query','coordinates','bg'].filter(k=>k in obj).map(k=>`<div class="row"><span>${BASIC_NAMES[k]}</span><input type="text" data-basic="${k}" value="${esc(obj[k])}"></div>`).join('');
+}
+function itemCard(obj,path,open){
+  const name=(obj.ko&&obj.ko.title)||obj.id;
+  return `<details class="item" data-path="${path}" ${open?'open':''}><summary>${esc(name)} ${obj.visible?'':'<span class="hidden-badge">숨김</span>'}</summary><div class="body">${basicRows(obj)}${langRows(obj)}</div></details>`;
+}
+const TABS={
+  events:{name:'겨울 행사',render:()=>data.events.map((e,i)=>itemCard(e,'events.'+i)).join('')},
+  newyear:{name:'새해 카운트다운',render:()=>itemCard(data.bosingak,'bosingak')+data.countdowns.map((e,i)=>itemCard(e,'countdowns.'+i)).join('')},
+  text:{name:'페이지 문구',render:()=>{
+    const t=data.translations,keys=Object.keys(t.ko);
+    return `<details class="item" open data-path="translations"><summary>페이지 곳곳의 문구</summary><div class="body"><p class="note">{n} 자리에는 행사 개수가 들어가요. 지우지 마세요.</p>${keys.map(k=>`<div class="row"><span>${esc(k)}</span><div class="langs">${LANGS.filter(([l])=>shown.has(l)).map(([l,n])=>`<label class="lang"><b>${n}</b><textarea data-lang="${l}" data-key="${esc(k)}" rows="${String(t[l]?.[k]||'').length>60?3:1}">${esc(t[l]?.[k]??'')}</textarea></label>`).join('')}</div></div>`).join('')}</div></details>`;}},
+  hotel:{name:'호텔 정보',render:()=>`<details class="item" open data-path="hotel"><summary>호텔 정보</summary><div class="body">${Object.keys(data.hotel).map(k=>`<div class="row"><span>${esc(k)}</span><input type="text" data-field="${esc(k)}" value="${esc(data.hotel[k])}"></div>`).join('')}<div class="row"><span>날짜(updated)</span><input type="text" data-top="updated" value="${esc(data.updated)}"></div></div></details>`}
+};
+let tab='events';
+function draw(){
+  document.getElementById('tabs').innerHTML=Object.entries(TABS).map(([k,v])=>`<button type="button" data-tab="${k}" aria-pressed="${k===tab}">${v.name}</button>`).join('');
+  document.getElementById('panel').innerHTML=TABS[tab].render();
+}
+document.getElementById('lang-pick').insertAdjacentHTML('beforeend',LANGS.map(([l,n])=>`<label><input type="checkbox" value="${l}" ${shown.has(l)?'checked':''}> ${n}</label>`).join(''));
+document.getElementById('lang-pick').addEventListener('change',e=>{if(e.target.checked)shown.add(e.target.value);else shown.delete(e.target.value);draw();});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(b){tab=b.dataset.tab;draw();}});
+function target(path){return path.split('.').reduce((o,k)=>o[k],data);}
+document.getElementById('panel').addEventListener('input',e=>{
+  const el=e.target,box=el.closest('[data-path]');if(!box)return;const obj=target(box.dataset.path);
+  if(el.dataset.lang){(obj[el.dataset.lang]=obj[el.dataset.lang]||{})[el.dataset.key]=el.value;}
+  else if(el.dataset.basic){obj[el.dataset.basic]=el.type==='checkbox'?el.checked:el.value;}
+  else if(el.dataset.field){obj[el.dataset.field]=el.value;}
+  else if(el.dataset.top){data[el.dataset.top]=el.value;}
+  save();
+});
+document.getElementById('panel').addEventListener('change',e=>{if(e.target.dataset.basic==='visible')draw();});
+document.getElementById('preview').addEventListener('click',()=>{save();window.open('index.html?preview=1','_blank');});
+document.getElementById('download').addEventListener('click',()=>{
+  const out='// Seoul Winter Guide content. Edit this with admin.html, then upload the downloaded data.js to GitHub.\nwindow.SITE_DATA = '+JSON.stringify(data,null,1)+';\n';
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([out],{type:'text/javascript'}));a.download='data.js';document.body.appendChild(a);a.click();a.remove();
+  toast('data.js를 내려받았어요. GitHub에 올려 주세요.');
+});
+draw();
+</script>
+</body>
+</html>
