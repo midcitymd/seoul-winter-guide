@@ -106,3 +106,7 @@ text-underline-offset: .22em;
 .detail-korean span[lang=ko]{font-size:.95rem;font-weight:500}
 .dialog-poster{width:150px;height:auto;border-radius:3px;box-shadow:0 8px 20px #15284133;margin-bottom:18px}
 .crowd-here{width:100%;margin-top:10px}
+/* Japanese and Chinese have no spaces: keep-all would make whole lines unbreakable and push the page wider than the phone. */
+.cjk:not(.ko) h1,.cjk:not(.ko) h2,.cjk:not(.ko) .event-card h3{word-break:normal;overflow-wrap:anywhere;line-break:strict}
+@media(max-width:560px){:lang(ja) .hero h1{font-size:2.9rem}}
+@media(max-width:370px){:lang(ja) .hero h1{font-size:2.5rem}}
