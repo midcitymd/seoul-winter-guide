@@ -105,3 +105,4 @@ text-underline-offset: .22em;
 .detail-korean .address-local{font-size:.875rem;color:var(--muted)}
 .detail-korean span[lang=ko]{font-size:.95rem;font-weight:500}
 .dialog-poster{width:150px;height:auto;border-radius:3px;box-shadow:0 8px 20px #15284133;margin-bottom:18px}
+.crowd-here{width:100%;margin-top:10px}

@@ -78,6 +78,7 @@ window.SITE_DATA = {
   "addressLabel": "한글 주소 (택시 기사님께 보여주세요)",
   "copy": "복사", "official": "공식 행사 안내 보기", "confirmed": "2026년 12월 17일 확인 · 한국 시간 기준",
   "copied": "한글 주소를 복사했어요.", "copyFailed": "복사하지 못했어요. 한글 주소를 선택해 직접 복사해 주세요.",
+  "crowdHere": "이 장소 실시간 혼잡도", "crowdHereNote": "서울시 지도(한국어)가 열리고 이 일대가 바로 선택돼요. 초록은 여유, 빨강은 붐빔이에요.",
   "close": "행사 상세 닫기"
 },
 "en": {
@@ -133,6 +134,7 @@ window.SITE_DATA = {
   "addressLabel": "Address in Korean (show this to your taxi driver)",
   "copy": "Copy", "official": "Official event information", "confirmed": "Checked 17 December 2026 · All times KST",
   "copied": "Korean address copied.", "copyFailed": "Could not copy. Please select and copy the Korean address.",
+  "crowdHere": "Live crowd level here", "crowdHereNote": "Opens Seoul’s city map (in Korean) with this area already selected. Green means quiet, red means crowded.",
   "close": "Close event details"
 },
 "ja": {
@@ -188,6 +190,7 @@ window.SITE_DATA = {
   "addressLabel": "韓国語の住所（タクシーの運転手にお見せください）",
   "copy": "コピー", "official": "公式イベント情報", "confirmed": "2026年12月17日確認・韓国時間",
   "copied": "韓国語の住所をコピーしました。", "copyFailed": "コピーできませんでした。韓国語の住所を選択してコピーしてください。",
+  "crowdHere": "この場所のリアルタイム混雑状況", "crowdHereNote": "ソウル市の地図（韓国語）がこのエリアを選択した状態で開きます。緑は空いている、赤は混雑を表します。",
   "close": "詳細を閉じる"
 },
 "zh-Hans": {
@@ -243,6 +246,7 @@ window.SITE_DATA = {
   "addressLabel": "韩文地址（请出示给出租车司机）",
   "copy": "复制", "official": "官方活动信息", "confirmed": "2026年12月17日核实 · 韩国时间",
   "copied": "已复制韩文地址。", "copyFailed": "无法复制。请选中韩文地址后手动复制。",
+  "crowdHere": "查看此地实时拥挤程度", "crowdHereNote": "将打开首尔市地图（韩文），并直接选中这一带。绿色表示人少，红色表示拥挤。",
   "close": "关闭详情"
 },
 "zh-Hant": {
@@ -298,12 +302,13 @@ window.SITE_DATA = {
   "addressLabel": "韓文地址（請出示給計程車司機）",
   "copy": "複製", "official": "官方活動資訊", "confirmed": "2026年12月17日核實 · 韓國時間",
   "copied": "已複製韓文地址。", "copyFailed": "無法複製。請選取韓文地址後手動複製。",
+  "crowdHere": "查看此地即時擁擠程度", "crowdHereNote": "將開啟首爾市地圖（韓文），並直接選取這一帶。綠色表示人少，紅色表示擁擠。",
   "close": "關閉詳情"
 }
 },
 "events": [
 {
-  "id": "shinsegae", "category": "lights", "visible": true, "photo": true, "bg": "#602a1e",
+  "id": "shinsegae", "crowdSpot": "명동 관광특구", "crowdX": "37.564148", "crowdY": "126.98185", "category": "lights", "visible": true, "photo": true, "bg": "#602a1e",
   "image": "assets/shinsegae.jpg",
   "coordinates": "37.561114,126.98124",
   "query": "Shinsegae Department Store Main Store 63 Sogong-ro Seoul",
@@ -317,7 +322,7 @@ window.SITE_DATA = {
   "zh-Hant": {"tag": "明洞閃耀之夜", "area": "明洞 · 新世界百貨總店", "title": "新世界廣場", "description": "在點亮明洞夜晚的巨型螢幕上，欣賞聖誕故事。", "date": "至2027.01.31", "time": "17:00 – 24:00", "fullDate": "放映至2027年1月31日", "fullTime": "每天 17:00 – 24:00", "venue": "新世界百貨總店 · 首爾中區小公路63", "fee": "戶外媒體外牆，觀看資訊請查看官方頁面。", "tip": "12月31日的明洞跨年倒數在 Noon Square（눈스퀘어）前的明洞Y廣場舉行。請在下方跨年列表中點選「明洞廣場跨年倒數」查看前往舞台的路線。"}
 },
 {
-  "id": "lantern", "category": "lights", "visible": true, "photo": false, "bg": "#193854",
+  "id": "lantern", "crowdSpot": "종로·청계 관광특구", "crowdX": "37.57", "crowdY": "126.99737", "category": "lights", "visible": true, "photo": false, "bg": "#193854",
   "image": "assets/lantern-poster.jpg",
   "coordinates": "37.569165,126.978618",
   "query": "Cheonggye Plaza Seoul",
@@ -331,7 +336,7 @@ window.SITE_DATA = {
   "zh-Hant": {"tag": "沿著清溪川漫步的夜晚", "area": "清溪川", "title": "首爾燈籠節", "description": "沿著清溪川綿延的燈光裝置，享受悠閒的冬日散步。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "每天 18:00 – 23:00", "venue": "清溪川一帶 · 清溪廣場至三一橋", "fee": "免費", "tip": "地圖以清溪廣場為出發點。進出清溪川請遵循現場指引和安全人員的指示。"}
 },
 {
-  "id": "gwanghwamun", "category": "lights", "visible": true, "photo": false, "bg": "#55324c",
+  "id": "gwanghwamun", "crowdSpot": "광화문광장", "crowdX": "37.57341", "crowdY": "126.97692", "category": "lights", "visible": true, "photo": false, "bg": "#55324c",
   "image": "assets/gwanghwamun-poster.jpg",
   "coordinates": "37.576044,126.977019",
   "query": "Gwanghwamun Gate Seoul",
@@ -345,7 +350,7 @@ window.SITE_DATA = {
   "zh-Hant": {"tag": "以光重現的光化門", "area": "光化門", "title": "首爾之光 光化門", "description": "欣賞以光化門為巨型畫布的媒體藝術表演。", "date": "光化門影像至1/3 · 廣場燈光裝置至1/10", "time": "18:00–23:00 · 每小時20分、50分放映", "fullDate": "光化門媒體外牆：2026年12月11日–2027年1月3日\n廣場燈光裝置：2026年12月11日–2027年1月10日", "fullTime": "每天 18:00–23:00\n光化門媒體外牆表演於每小時20分和50分開始。", "venue": "光化門及光化門廣場北側", "fee": "觀看及入場資訊請查看官方節目介紹。", "tip": "媒體外牆表演在廣場北側的光化門舉行，與廣場南側的光化門市集是不同的活動。"}
 },
 {
-  "id": "market", "category": "winter", "visible": true, "photo": false, "bg": "#723e3f",
+  "id": "market", "crowdSpot": "광화문광장", "crowdX": "37.57341", "crowdY": "126.97692", "category": "winter", "visible": true, "photo": false, "bg": "#723e3f",
   "image": "assets/market-poster.jpg",
   "coordinates": "37.571,126.9769",
   "query": "Gwanghwamun Square Seoul",
@@ -359,7 +364,7 @@ window.SITE_DATA = {
   "zh-Hant": {"tag": "想順路逛逛的冬季市集", "area": "光化門廣場", "title": "光化門市集", "description": "逛逛季節小物和美食，在聖誕樹前留下美好回憶。", "date": "2026.12.11 – 2027.01.10", "time": "17:30起 · 依星期不同", "fullDate": "2026年12月11日 – 2027年1月10日", "fullTime": "週日–週四 17:30–22:00\n週五–週六 17:30–22:30", "venue": "光化門廣場南側及世宗路公園一帶", "fee": "購物及個別體驗可能另行收費。", "tip": "同一天逛光化門市集和首爾之光光化門，可以一次感受整個廣場的冬日氛圍。"}
 },
 {
-  "id": "ice", "category": "winter", "visible": true, "photo": false, "bg": "#6695a4",
+  "id": "ice", "crowdSpot": "광화문·덕수궁", "crowdX": "37.57093", "crowdY": "126.97719", "category": "winter", "visible": true, "photo": false, "bg": "#6695a4",
   "image": "assets/ice-poster.jpg",
   "coordinates": "37.56556,126.97806",
   "query": "Seoul Plaza Ice Skating Rink Seoul City Hall",
@@ -373,7 +378,7 @@ window.SITE_DATA = {
   "zh-Hant": {"tag": "在市中心享受冬日樂趣", "area": "首爾廣場 · 市政廳", "title": "首爾廣場滑冰場", "description": "在首爾市中心滑冰，留下美好的冬季回憶。", "date": "2026.12.18 – 2027.02.09", "time": "12/18 17:30起 · 之後10:00起", "fullDate": "2026年12月18日 – 2027年2月9日", "fullTime": "12月18日開幕當天17:30起入場。\n之後週日–週四 10:00–21:30，週五–週六 10:00–隔日00:30\n12月24日、31日營業至隔日01:00。", "venue": "首爾市政廳前 首爾廣場", "fee": "12月18日所有場次免費，僅限現場取票。\n之後每場1,000韓元（含冰鞋、頭盔、護膝租借）。可線上預約或現場購票。", "tip": "出發前請確認各場次剩餘名額和營運狀態。營運可能因天氣而變動。"}
 },
 {
-  "id": "ddp", "category": "lights", "visible": true, "photo": false, "bg": "#4e4d73",
+  "id": "ddp", "crowdSpot": "DDP(동대문디자인플라자)", "crowdX": "37.56699", "crowdY": "127.01029", "category": "lights", "visible": true, "photo": false, "bg": "#4e4d73",
   "image": "assets/ddp-poster.jpg",
   "coordinates": "37.5669,127.0094",
   "query": "Dongdaemun Design Plaza Seoul",
@@ -388,7 +393,7 @@ window.SITE_DATA = {
 }
 ],
 "bosingak": {
-  "id": "bosingak", "category": "newyear", "visible": true,
+  "id": "bosingak", "crowdSpot": "보신각", "crowdX": "37.570583", "crowdY": "126.98341", "category": "newyear", "visible": true,
   "image": "assets/bosingak-poster.jpg",
   "coordinates": "37.5699,126.9834",
   "query": "Bosingak Pavilion Seoul",
@@ -403,7 +408,7 @@ window.SITE_DATA = {
 },
 "countdowns": [
 {
-  "id": "myeongdong-countdown", "category": "newyear", "visible": true,
+  "id": "myeongdong-countdown", "crowdSpot": "명동 관광특구", "crowdX": "37.564148", "crowdY": "126.98185", "category": "newyear", "visible": true,
   "coordinates": "37.5634327,126.9828804",
   "query": "Noon Square, 14 Myeongdong-gil, Jung-gu, Seoul",
   "korean": "눈스퀘어 앞 명동 Y광장 · 서울 중구 명동길 14",
@@ -416,7 +421,7 @@ window.SITE_DATA = {
   "zh-Hant": {"title": "明洞廣場跨年倒數", "area": "跨年 · 明洞", "description": "在明洞街的戶外舞台欣賞演出，並一起進行午夜倒數。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "時間待公布", "venue": "Noon Square（눈스퀘어）前 明洞Y廣場戶外舞台 · 樂天百貨總店對面", "fee": "觀看資訊請查看中區官方公告。", "tip": "中區公布活動時間後，我們會立即更新本頁面。路線將導航至戶外舞台前的 Noon Square 大樓。"}
 },
 {
-  "id": "gwanghwamun-countdown", "category": "newyear", "visible": true,
+  "id": "gwanghwamun-countdown", "crowdSpot": "광화문광장", "crowdX": "37.57341", "crowdY": "126.97692", "category": "newyear", "visible": true,
   "coordinates": "37.5746,126.9768",
   "query": "Northern Gwanghwamun Square, Seoul",
   "korean": "광화문광장 북측 야외무대 · 서울 종로구 세종대로 172",
@@ -429,7 +434,7 @@ window.SITE_DATA = {
   "zh-Hant": {"title": "光化門跨年倒數", "area": "跨年 · 光化門", "description": "光化門廣場北側舞台將舉行年終演出、媒體倒數和新年慶祝演出。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "22:00–隔日00:30", "venue": "光化門廣場北側戶外舞台", "fee": "現場觀看區域和動線請查看首爾市官方資訊。", "tip": "抵達廣場北側後，請依照戶外舞台的指示牌前往。"}
 },
 {
-  "id": "ddp-countdown", "category": "newyear", "visible": true,
+  "id": "ddp-countdown", "crowdSpot": "DDP(동대문디자인플라자)", "crowdX": "37.56699", "crowdY": "127.01029", "category": "newyear", "visible": true,
   "coordinates": "37.5669,127.0094",
   "query": "Dongdaemun Design Plaza, Seoul",
   "korean": "동대문디자인플라자 · 서울 중구 을지로 281",

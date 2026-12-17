@@ -76,7 +76,7 @@ const save=()=>{try{localStorage.setItem(DRAFT_KEY,JSON.stringify(data))}catch{}
 const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)};
 
 const FIELD_NAMES={tag:'카드 위 라벨',area:'지역',title:'행사 이름',description:'소개',date:'카드 날짜',time:'카드 시간',fullDate:'상세 기간',fullTime:'상세 시간',venue:'장소',fee:'이용 안내',tip:'팁'};
-const BASIC_NAMES={visible:'손님 화면에 보이기',image:'이미지 경로',source:'공식 안내 링크',korean:'한글 주소 (택시용)',addressEn:'영문 주소',query:'구글지도 검색어',coordinates:'좌표 (위도,경도)',bg:'카드 배경색'};
+const BASIC_NAMES={visible:'손님 화면에 보이기',image:'이미지 경로',source:'공식 안내 링크',korean:'한글 주소 (택시용)',addressEn:'영문 주소',query:'구글지도 검색어',coordinates:'좌표 (위도,경도)',bg:'카드 배경색',crowdSpot:'혼잡도 장소 이름 (서울시 지도)',crowdX:'혼잡도 위도',crowdY:'혼잡도 경도'};
 
 function langRows(obj){
   const keys=[...new Set(LANGS.flatMap(([l])=>Object.keys(obj[l]||{})))];
@@ -84,7 +84,7 @@ function langRows(obj){
 }
 function basicRows(obj){
   return `<label class="check"><input type="checkbox" data-basic="visible" ${obj.visible?'checked':''}> ${BASIC_NAMES.visible}</label>`+
-    ['image','source','korean','addressEn','query','coordinates','bg'].filter(k=>k in obj).map(k=>`<div class="row"><span>${BASIC_NAMES[k]}</span><input type="text" data-basic="${k}" value="${esc(obj[k])}"></div>`).join('');
+    ['image','source','korean','addressEn','query','coordinates','crowdSpot','crowdX','crowdY','bg'].filter(k=>k in obj).map(k=>`<div class="row"><span>${BASIC_NAMES[k]}</span><input type="text" data-basic="${k}" value="${esc(obj[k])}"></div>`).join('');
 }
 function itemCard(obj,path,open){
   const name=(obj.ko&&obj.ko.title)||obj.id;
