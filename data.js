@@ -93,7 +93,7 @@ window.SITE_DATA = {
   "heroAlt": "The illuminated MIDCITY Myeongdong hotel sign at night, framed by warm festive lights",
   "guideEyebrow": "STEP OUT. LOOK UP. FEEL THE SEASON.",
   "guideTitle": "A little wonder, everywhere.",
-  "guideDescription": "Sparkling streets and places you’ll want to linger.\nDiscover a winter in Seoul to remember.",
+  "guideDescription": "Winter lights along Cheonggyecheon Stream and the Christmas market at Gwanghwamun Square.\nFavourite winter spots close to the hotel, picked for your stay.",
   "crowdLink": "Check live crowd levels",
   "crowdNote": "The Seoul city map opens around Gwanghwamun and Deoksugung. Select another area to check its crowd level.",
   "filterAll": "All experiences", "filterLights": "Lights & art", "filterWinter": "Markets & ice",
@@ -195,14 +195,14 @@ window.SITE_DATA = {
   "close": "詳細を閉じる"
 },
 "zh-Hans": {
-  "pageTitle": "首尔冬季指南 | 明洞美居酒店 Hotel Midcity",
+  "pageTitle": "首尔冬季指南 | Hotel Midcity Myeongdong",
   "skip": "跳至活动指南",
   "navExplore": "冬季活动", "navNewyear": "跨年倒计时", "navHotel": "返回酒店",
   "heroEyebrow": "MIDCITY 为您准备的首尔冬季指南",
   "heroTitle1": "首尔之夜，", "heroTitle2": "闪耀时刻。",
   "heroDescription": "流光溢彩的街道，让人想停留的角落。\n来感受一个难忘的首尔冬天吧。",
   "heroCta": "探索首尔的冬天", "heroSeason": "SEOUL · WINTER 2026—2027", "heroCaption": "",
-  "heroAlt": "夜晚闪耀的明洞美居酒店招牌与温暖的灯光",
+  "heroAlt": "夜晚闪耀的 MIDCITY 酒店招牌与温暖的灯光",
   "guideEyebrow": "走出酒店，首尔的冬天就此开始",
   "guideTitle": "每一步，都是闪亮的首尔。",
   "guideDescription": "清溪川的灯光，光化门的圣诞市集。\n为您精选了入住期间方便前往的酒店周边冬季景点。",
@@ -231,7 +231,7 @@ window.SITE_DATA = {
   "hotelMap": "查看酒店地图", "copyAddress": "复制地址", "openNaver": "在 Naver 地图中查看",
   "footerTagline": "一份小小的指南，让旅程更闪亮。", "hotelWebsite": "酒店官网",
   "sourcesTitle": "官方信息及图片来源",
-  "sourcesNote": "本指南由明洞美居酒店（Hotel Midcity Myeongdong）为住客制作。活动信息已于2026年12月17日根据各主办方官方信息核实。",
+  "sourcesNote": "本指南由 Hotel Midcity Myeongdong 为住客制作。活动信息已于2026年12月17日根据各主办方官方信息核实。",
   "sourceFestival": "首尔冬季庆典 · 活动日程及官方海报",
   "sourceSeoul": "首尔市 · 首尔之光光化门及跨年倒计时信息",
   "sourceShinsegae": "新世界集团新闻室 · 媒体外墙介绍",
@@ -242,7 +242,7 @@ window.SITE_DATA = {
   "details": "详情 · 路线", "empty": "此分类暂无活动。", "posterAlt": "官方活动海报：",
   "dates": "日期", "hours": "时间", "place": "地点", "admission": "参观信息",
   "mapTitle": "如何前往",
-  "mapDescription": "从明洞美居酒店出发，公共交通路线请用 Google 地图查看，步行路线请用 Naver 地图查看。",
+  "mapDescription": "从 Hotel Midcity Myeongdong 出发，公共交通路线请用 Google 地图查看，步行路线请用 Naver 地图查看。",
   "maps": "地图链接将在新标签页中打开",
   "addressLabel": "韩文地址（请出示给出租车司机）",
   "copy": "复制", "official": "官方活动信息", "confirmed": "2026年12月17日核实 · 韩国时间",
@@ -251,14 +251,14 @@ window.SITE_DATA = {
   "close": "关闭详情"
 },
 "zh-Hant": {
-  "pageTitle": "首爾冬季指南 | 明洞美居飯店 Hotel Midcity",
+  "pageTitle": "首爾冬季指南 | Hotel Midcity Myeongdong",
   "skip": "跳至活動指南",
   "navExplore": "冬季活動", "navNewyear": "跨年倒數", "navHotel": "返回飯店",
   "heroEyebrow": "MIDCITY 為您準備的首爾冬季指南",
   "heroTitle1": "首爾之夜，", "heroTitle2": "閃耀時刻。",
   "heroDescription": "流光溢彩的街道，讓人想停留的角落。\n來感受一個難忘的首爾冬天吧。",
   "heroCta": "探索首爾的冬天", "heroSeason": "SEOUL · WINTER 2026—2027", "heroCaption": "",
-  "heroAlt": "夜晚閃耀的明洞美居飯店招牌與溫暖的燈光",
+  "heroAlt": "夜晚閃耀的 MIDCITY 飯店招牌與溫暖的燈光",
   "guideEyebrow": "走出飯店，首爾的冬天就此開始",
   "guideTitle": "每一步，都是閃亮的首爾。",
   "guideDescription": "清溪川的燈光，光化門的聖誕市集。\n為您精選了入住期間方便前往的飯店周邊冬季景點。",
@@ -287,7 +287,7 @@ window.SITE_DATA = {
   "hotelMap": "查看飯店地圖", "copyAddress": "複製地址", "openNaver": "在 Naver 地圖中查看",
   "footerTagline": "一份小小的指南，讓旅程更閃亮。", "hotelWebsite": "飯店官網",
   "sourcesTitle": "官方資訊及圖片來源",
-  "sourcesNote": "本指南由明洞美居飯店（Hotel Midcity Myeongdong）為住客製作。活動資訊已於2026年12月17日依各主辦單位官方資訊核實。",
+  "sourcesNote": "本指南由 Hotel Midcity Myeongdong 為住客製作。活動資訊已於2026年12月17日依各主辦單位官方資訊核實。",
   "sourceFestival": "首爾冬季慶典 · 活動日程及官方海報",
   "sourceSeoul": "首爾市 · 首爾之光光化門及跨年倒數資訊",
   "sourceShinsegae": "新世界集團新聞室 · 媒體外牆介紹",
@@ -298,7 +298,7 @@ window.SITE_DATA = {
   "details": "詳情 · 路線", "empty": "此分類暫無活動。", "posterAlt": "官方活動海報：",
   "dates": "日期", "hours": "時間", "place": "地點", "admission": "參觀資訊",
   "mapTitle": "如何前往",
-  "mapDescription": "從明洞美居飯店出發，大眾運輸路線請用 Google 地圖查看，步行路線請用 Naver 地圖查看。",
+  "mapDescription": "從 Hotel Midcity Myeongdong 出發，大眾運輸路線請用 Google 地圖查看，步行路線請用 Naver 地圖查看。",
   "maps": "地圖連結將在新分頁中開啟",
   "addressLabel": "韓文地址（請出示給計程車司機）",
   "copy": "複製", "official": "官方活動資訊", "confirmed": "2026年12月17日核實 · 韓國時間",
@@ -318,7 +318,7 @@ window.SITE_DATA = {
   "source": "https://www.shinsegaegroupnewsroom.com/2026-shinsegae-group-christmas-photo-spot-tour/",
   "ko": {"tag": "명동의 반짝이는 밤", "area": "명동 · 신세계백화점 본점", "title": "신세계스퀘어", "description": "명동의 밤을 가득 채우는 초대형 화면에서 크리스마스 이야기를 만나보세요.", "date": "2027.01.31까지", "time": "17:00 – 24:00", "fullDate": "2027년 1월 31일까지 상영", "fullTime": "매일 17:00 – 24:00", "venue": "신세계백화점 본점 · 서울 중구 소공로 63", "fee": "야외 미디어파사드. 관람 안내는 공식 페이지를 확인해 주세요.", "tip": "12월 31일 명동 카운트다운은 눈스퀘어 앞 명동 Y광장에서 열립니다. 아래 새해맞이 목록의 ‘명동스퀘어 카운트다운’에서 무대까지의 길을 확인하세요."},
   "en": {"tag": "A MYEONGDONG MOMENT", "area": "MYEONGDONG", "title": "Shinsegae Square", "description": "A larger-than-life Christmas story, glowing across the heart of Myeongdong.", "date": "Until 31 Jan 2027", "time": "17:00 – midnight", "fullDate": "On display through 31 January 2027", "fullTime": "Daily, 17:00 – 24:00", "venue": "Shinsegae Department Store, Main Store · 63 Sogong-ro", "fee": "Outdoor media display. See the official guide for viewing information.", "tip": "The Myeongdong countdown on 31 December takes place at Myeongdong Y Plaza in front of Noon Square. Open “Myeongdong Square Countdown” in the New Year’s Eve section for directions to the stage."},
-  "ja": {"tag": "明洞のきらめく夜", "area": "明洞・新世界百貨店 本店", "title": "新世界スクエア", "description": "明洞の夜を彩る超大型スクリーンで、クリスマスの物語をお楽しみください。", "date": "2027.01.31まで", "time": "17:00 – 24:00", "fullDate": "2027年1月31日まで上映", "fullTime": "毎日 17:00 – 24:00", "venue": "新世界百貨店 本店・ソウル中区 小公路63", "fee": "屋外メディアファサード。観覧案内は公式ページをご確認ください。", "tip": "12月31日の明洞カウントダウンは、ヌンスクエア前の明洞Y広場で開催されます。下の年越しリストの「明洞スクエア カウントダウン」でステージまでの行き方をご確認ください。"},
+  "ja": {"tag": "明洞のきらめく夜", "area": "明洞・新世界百貨店 本店", "title": "新世界スクエア", "description": "明洞の夜を彩る超大型スクリーンで、クリスマスの物語をお楽しみください。", "date": "2027.01.31まで", "time": "17:00 – 24:00", "fullDate": "2027年1月31日まで上映", "fullTime": "毎日 17:00 – 24:00", "venue": "新世界百貨店 本店・ソウル中区 小公路63", "fee": "屋外メディアファサード。観覧案内は公式ページをご確認ください。", "tip": "12月31日の明洞カウントダウンは、NOON SQUARE（ヌーンスクエア）前の明洞Y広場で開催されます。下の年越しリストの「明洞スクエア カウントダウン」でステージまでの行き方をご確認ください。"},
   "zh-Hans": {"tag": "明洞闪耀之夜", "area": "明洞 · 新世界百货总店", "title": "新世界广场", "description": "在点亮明洞夜晚的巨型屏幕上，欣赏圣诞故事。", "date": "至2027.01.31", "time": "17:00 – 24:00", "fullDate": "放映至2027年1月31日", "fullTime": "每天 17:00 – 24:00", "venue": "新世界百货总店 · 首尔中区小公路63", "fee": "户外媒体外墙，观看信息请查看官方页面。", "tip": "12月31日的明洞跨年倒计时在 Noon Square（눈스퀘어）前的明洞Y广场举行。请在下方跨年列表中点击“明洞广场跨年倒计时”查看前往舞台的路线。"},
   "zh-Hant": {"tag": "明洞閃耀之夜", "area": "明洞 · 新世界百貨總店", "title": "新世界廣場", "description": "在點亮明洞夜晚的巨型螢幕上，欣賞聖誕故事。", "date": "至2027.01.31", "time": "17:00 – 24:00", "fullDate": "放映至2027年1月31日", "fullTime": "每天 17:00 – 24:00", "venue": "新世界百貨總店 · 首爾中區小公路63", "fee": "戶外媒體外牆，觀看資訊請查看官方頁面。", "tip": "12月31日的明洞跨年倒數在 Noon Square（눈스퀘어）前的明洞Y廣場舉行。請在下方跨年列表中點選「明洞廣場跨年倒數」查看前往舞台的路線。"}
 },
@@ -330,11 +330,11 @@ window.SITE_DATA = {
   "korean": "청계광장 · 서울 중구 태평로1가 1",
   "addressEn": "Cheonggye Plaza, 1 Taepyeongno 1-ga, Jung-gu, Seoul",
   "source": "https://korean.visitseoul.net/events/2026SeoulLanternFestival/KOPi0rhml",
-  "ko": {"tag": "청계천을 따라 걷는 밤", "area": "청계천", "title": "서울빛초롱축제", "description": "청계천을 따라 이어지는 빛 조형물과 함께 느긋한 겨울 산책을 즐겨보세요.", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026년 12월 11일 – 2027년 1월 31일", "fullTime": "매일 18:00 – 23:00", "venue": "청계천 일대 · 청계광장 – 삼일교", "fee": "무료", "tip": "지도는 출발 지점으로 청계광장을 안내합니다. 청계천 출입은 현장 안내와 안전요원의 지시에 따라 주세요."},
-  "en": {"tag": "ALONG THE STREAM", "area": "CHEONGGYECHEON", "title": "Seoul Lantern Festival", "description": "Follow the stream through a winter evening of lanterns and light.", "date": "11 Dec 2026 – 31 Jan 2027", "time": "18:00 – 23:00", "fullDate": "11 December 2026 – 31 January 2027", "fullTime": "Daily, 18:00 – 23:00", "venue": "Cheonggyecheon · Cheonggye Plaza to Samilgyo Bridge", "fee": "Free admission", "tip": "The map opens Cheonggye Plaza as a starting point. Follow signs and staff directions for access to the stream."},
-  "ja": {"tag": "清渓川沿いを歩く夜", "area": "清渓川", "title": "ソウルランタンフェスティバル", "description": "清渓川沿いに続く光のオブジェとともに、のんびりと冬の散歩をお楽しみください。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "毎日 18:00 – 23:00", "venue": "清渓川一帯・清渓広場 – 三一橋", "fee": "無料", "tip": "地図は出発地点として清渓広場を案内します。清渓川への出入りは現地の案内と安全スタッフの指示に従ってください。"},
-  "zh-Hans": {"tag": "沿着清溪川漫步的夜晚", "area": "清溪川", "title": "首尔灯笼节", "description": "沿着清溪川绵延的灯光装置，享受悠闲的冬日散步。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "每天 18:00 – 23:00", "venue": "清溪川一带 · 清溪广场至三一桥", "fee": "免费", "tip": "地图以清溪广场为出发点。进出清溪川请遵循现场指引和安全人员的指示。"},
-  "zh-Hant": {"tag": "沿著清溪川漫步的夜晚", "area": "清溪川", "title": "首爾燈籠節", "description": "沿著清溪川綿延的燈光裝置，享受悠閒的冬日散步。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "每天 18:00 – 23:00", "venue": "清溪川一帶 · 清溪廣場至三一橋", "fee": "免費", "tip": "地圖以清溪廣場為出發點。進出清溪川請遵循現場指引和安全人員的指示。"}
+  "ko": {"tag": "청계천을 따라 걷는 밤", "area": "청계천", "title": "서울빛초롱축제", "description": "청계천을 따라 이어지는 빛 조형물과 함께 느긋한 겨울 산책을 즐겨보세요.", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026년 12월 11일 – 2027년 1월 31일", "fullTime": "매일 18:00 – 23:00", "venue": "청계천 일대 · 청계광장 – 삼일교", "fee": "무료", "tip": "길찾기는 호텔에서 청계광장까지 안내해요. 축제 산책은 청계광장에서 시작하세요. 청계천 출입은 현장 안내와 안전요원의 지시에 따라 주세요."},
+  "en": {"tag": "ALONG THE STREAM", "area": "CHEONGGYECHEON", "title": "Seoul Lantern Festival", "description": "Follow the stream through a winter evening of lanterns and light.", "date": "11 Dec 2026 – 31 Jan 2027", "time": "18:00 – 23:00", "fullDate": "11 December 2026 – 31 January 2027", "fullTime": "Daily, 18:00 – 23:00", "venue": "Cheonggyecheon · Cheonggye Plaza to Samilgyo Bridge", "fee": "Free admission", "tip": "Directions take you from the hotel to Cheonggye Plaza, where the festival walk begins. Follow signs and staff directions for access to the stream."},
+  "ja": {"tag": "清渓川沿いを歩く夜", "area": "清渓川", "title": "ソウルランタンフェスティバル", "description": "清渓川沿いに続く光のオブジェとともに、のんびりと冬の散歩をお楽しみください。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "毎日 18:00 – 23:00", "venue": "清渓川一帯・清渓広場 – 三一橋", "fee": "無料", "tip": "道案内はホテルから清渓広場までをご案内します。フェスティバルの散策は清渓広場から始めてください。清渓川への出入りは現地の案内と安全スタッフの指示に従ってください。"},
+  "zh-Hans": {"tag": "沿着清溪川漫步的夜晚", "area": "清溪川", "title": "首尔灯笼节", "description": "沿着清溪川绵延的灯光装置，享受悠闲的冬日散步。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "每天 18:00 – 23:00", "venue": "清溪川一带 · 清溪广场至三一桥", "fee": "免费", "tip": "路线将从酒店导航至清溪广场，灯笼节的散步路线从清溪广场开始。进出清溪川请遵循现场指引和安全人员的指示。"},
+  "zh-Hant": {"tag": "沿著清溪川漫步的夜晚", "area": "清溪川", "title": "首爾燈籠節", "description": "沿著清溪川綿延的燈光裝置，享受悠閒的冬日散步。", "date": "2026.12.11 – 2027.01.31", "time": "18:00 – 23:00", "fullDate": "2026年12月11日 – 2027年1月31日", "fullTime": "每天 18:00 – 23:00", "venue": "清溪川一帶 · 清溪廣場至三一橋", "fee": "免費", "tip": "路線將從飯店導航至清溪廣場，燈籠節的散步路線從清溪廣場開始。進出清溪川請遵循現場指引和安全人員的指示。"}
 },
 {
   "id": "gwanghwamun", "crowdSpot": "광화문광장", "crowdX": "37.57341", "crowdY": "126.97692", "category": "lights", "visible": true, "photo": false, "bg": "#55324c",
@@ -343,12 +343,12 @@ window.SITE_DATA = {
   "query": "Gwanghwamun Gate Seoul",
   "korean": "광화문 · 서울 종로구 사직로 161",
   "addressEn": "Gwanghwamun Gate, 161 Sajik-ro, Jongno-gu, Seoul",
-  "source": "https://news.seoul.go.kr/culture/archives/535691",
-  "ko": {"tag": "빛으로 다시 만나는 광화문", "area": "광화문", "title": "서울라이트 광화문", "description": "광화문을 거대한 캔버스로 삼아 펼쳐지는 미디어아트를 감상해 보세요.", "date": "광화문 영상 1/3까지 · 광장 조형물 1/10까지", "time": "18:00–23:00 · 매시 20분·50분 상영", "fullDate": "광화문 미디어파사드: 2026년 12월 11일–2027년 1월 3일\n광장 빛 조형물: 2026년 12월 11일–2027년 1월 10일", "fullTime": "매일 18:00–23:00\n광화문 미디어파사드 공연은 매시 20분과 50분에 시작합니다.", "venue": "광화문 및 광화문광장 북측", "fee": "관람 및 출입 안내는 공식 프로그램을 확인해 주세요.", "tip": "미디어파사드는 광장 북측 광화문에서 진행됩니다. 광장 남측의 광화문 마켓과는 별도 프로그램입니다."},
-  "en": {"tag": "HISTORY, IN A NEW LIGHT", "area": "GWANGHWAMUN", "title": "Seoul Light Gwanghwamun", "description": "A historic gateway becomes a canvas for a luminous winter night.", "date": "Gate projections to 3 Jan · light installations to 10 Jan", "time": "18:00–23:00 · shows at :20 and :50", "fullDate": "Gate projections: 11 December 2026–3 January 2027\nSquare light installations: 11 December 2026–10 January 2027", "fullTime": "Daily, 18:00–23:00\nGate projection shows start at 20 and 50 minutes past each hour.", "venue": "Gwanghwamun Gate & northern Gwanghwamun Square", "fee": "Check the official programme for access details.", "tip": "The light show is at the northern end of the square. The winter market is a separate programme toward the south."},
-  "ja": {"tag": "光でよみがえる光化門", "area": "光化門", "title": "ソウルライト光化門", "description": "光化門を巨大なキャンバスにしたメディアアートをお楽しみください。", "date": "光化門映像 1/3まで・広場の光のオブジェ 1/10まで", "time": "18:00–23:00・毎時20分・50分に上映", "fullDate": "光化門メディアファサード：2026年12月11日–2027年1月3日\n広場の光のオブジェ：2026年12月11日–2027年1月10日", "fullTime": "毎日 18:00–23:00\n光化門メディアファサードの上演は毎時20分と50分に始まります。", "venue": "光化門および光化門広場 北側", "fee": "観覧・入場案内は公式プログラムをご確認ください。", "tip": "メディアファサードは広場北側の光化門で行われます。広場南側の光化門マーケットとは別のプログラムです。"},
-  "zh-Hans": {"tag": "以光重现的光化门", "area": "光化门", "title": "首尔之光 光化门", "description": "欣赏以光化门为巨型画布的媒体艺术表演。", "date": "光化门影像至1/3 · 广场灯光装置至1/10", "time": "18:00–23:00 · 每小时20分、50分放映", "fullDate": "光化门媒体外墙：2026年12月11日–2027年1月3日\n广场灯光装置：2026年12月11日–2027年1月10日", "fullTime": "每天 18:00–23:00\n光化门媒体外墙表演于每小时20分和50分开始。", "venue": "光化门及光化门广场北侧", "fee": "观看及入场信息请查看官方节目介绍。", "tip": "媒体外墙表演在广场北侧的光化门举行，与广场南侧的光化门市集是不同的活动。"},
-  "zh-Hant": {"tag": "以光重現的光化門", "area": "光化門", "title": "首爾之光 光化門", "description": "欣賞以光化門為巨型畫布的媒體藝術表演。", "date": "光化門影像至1/3 · 廣場燈光裝置至1/10", "time": "18:00–23:00 · 每小時20分、50分放映", "fullDate": "光化門媒體外牆：2026年12月11日–2027年1月3日\n廣場燈光裝置：2026年12月11日–2027年1月10日", "fullTime": "每天 18:00–23:00\n光化門媒體外牆表演於每小時20分和50分開始。", "venue": "光化門及光化門廣場北側", "fee": "觀看及入場資訊請查看官方節目介紹。", "tip": "媒體外牆表演在廣場北側的光化門舉行，與廣場南側的光化門市集是不同的活動。"}
+  "source": "https://seoullightgwanghwamun.com/ko/facade/program",
+  "ko": {"tag": "빛으로 다시 만나는 광화문", "area": "광화문", "title": "서울라이트 광화문", "description": "광화문을 거대한 캔버스로 삼아 펼쳐지는 미디어아트를 감상해 보세요.", "date": "광화문 영상 1/3까지 · 광장 조형물 1/10까지", "time": "18:00–23:00 · 광화문 영상 매시 정각·30분", "fullDate": "광화문 미디어파사드: 2026년 12월 11일–2027년 1월 3일\n광장 빛 조형물: 2026년 12월 11일–2027년 1월 10일", "fullTime": "매일 18:00–23:00\n광화문 미디어파사드: 매시 정각과 30분 시작(회당 약 28분, 마지막 22:30)\n광장 라이팅 공연: 매시 20분과 50분(회당 약 4분)", "venue": "광화문 및 광화문광장 북측", "fee": "관람 및 출입 안내는 공식 프로그램을 확인해 주세요.", "tip": "미디어파사드는 광장 북측 광화문에서 진행됩니다. 광장 남측의 광화문 마켓과는 별도 프로그램입니다."},
+  "en": {"tag": "HISTORY, IN A NEW LIGHT", "area": "GWANGHWAMUN", "title": "Seoul Light Gwanghwamun", "description": "A historic gateway becomes a canvas for a luminous winter night.", "date": "Gate projections to 3 Jan · light installations to 10 Jan", "time": "18:00–23:00 · gate shows on the hour & half hour", "fullDate": "Gate projections: 11 December 2026–3 January 2027\nSquare light installations: 11 December 2026–10 January 2027", "fullTime": "Daily, 18:00–23:00\nGate projections: on the hour and half hour (about 28 min each, last show 22:30)\nSquare lighting show: at 20 and 50 minutes past each hour (about 4 min)", "venue": "Gwanghwamun Gate & northern Gwanghwamun Square", "fee": "Check the official programme for access details.", "tip": "The light show is at the northern end of the square. The winter market is a separate programme toward the south."},
+  "ja": {"tag": "光でよみがえる光化門", "area": "光化門", "title": "ソウルライト光化門", "description": "光化門を巨大なキャンバスにしたメディアアートをお楽しみください。", "date": "光化門映像 1/3まで・広場の光のオブジェ 1/10まで", "time": "18:00–23:00・光化門映像は毎時0分・30分", "fullDate": "光化門メディアファサード：2026年12月11日–2027年1月3日\n広場の光のオブジェ：2026年12月11日–2027年1月10日", "fullTime": "毎日 18:00–23:00\n光化門メディアファサード：毎時0分と30分に開始（各回約28分、最終22:30）\n広場のライティング公演：毎時20分と50分（各回約4分）", "venue": "光化門および光化門広場 北側", "fee": "観覧・入場案内は公式プログラムをご確認ください。", "tip": "メディアファサードは広場北側の光化門で行われます。広場南側の光化門マーケットとは別のプログラムです。"},
+  "zh-Hans": {"tag": "以光重现的光化门", "area": "光化门", "title": "首尔之光 光化门", "description": "欣赏以光化门为巨型画布的媒体艺术表演。", "date": "光化门影像至1/3 · 广场灯光装置至1/10", "time": "18:00–23:00 · 光化门影像每小时整点、30分", "fullDate": "光化门媒体外墙：2026年12月11日–2027年1月3日\n广场灯光装置：2026年12月11日–2027年1月10日", "fullTime": "每天 18:00–23:00\n光化门媒体外墙：每小时整点和30分开始（每场约28分钟，末场22:30）\n广场灯光表演：每小时20分和50分（每场约4分钟）", "venue": "光化门及光化门广场北侧", "fee": "观看及入场信息请查看官方节目介绍。", "tip": "媒体外墙表演在广场北侧的光化门举行，与广场南侧的光化门市集是不同的活动。"},
+  "zh-Hant": {"tag": "以光重現的光化門", "area": "光化門", "title": "首爾之光 光化門", "description": "欣賞以光化門為巨型畫布的媒體藝術表演。", "date": "光化門影像至1/3 · 廣場燈光裝置至1/10", "time": "18:00–23:00 · 光化門影像每小時整點、30分", "fullDate": "光化門媒體外牆：2026年12月11日–2027年1月3日\n廣場燈光裝置：2026年12月11日–2027年1月10日", "fullTime": "每天 18:00–23:00\n光化門媒體外牆：每小時整點和30分開始（每場約28分鐘，末場22:30）\n廣場燈光表演：每小時20分和50分（每場約4分鐘）", "venue": "光化門及光化門廣場北側", "fee": "觀看及入場資訊請查看官方節目介紹。", "tip": "媒體外牆表演在廣場北側的光化門舉行，與廣場南側的光化門市集是不同的活動。"}
 },
 {
   "id": "market", "crowdSpot": "광화문광장", "crowdX": "37.57341", "crowdY": "126.97692", "category": "winter", "visible": true, "photo": false, "bg": "#723e3f",
@@ -389,8 +389,8 @@ window.SITE_DATA = {
   "ko": {"tag": "조금 더 멀리, 새로운 풍경", "area": "동대문", "title": "서울라이트 DDP", "description": "DDP의 곡면을 따라 펼쳐지는 빛과 미디어아트로 특별한 겨울밤을 만나보세요.", "date": "메인 상영 12/17–12/31 · 후속 행사 1/1–1/31", "time": "18:00–22:00 · 연장일 23:00까지", "fullDate": "크리스마스 공간 연출: 2026년 12월 11–31일\n메인 미디어파사드: 12월 17–31일\n365라이트 쇼·상설공연: 2027년 1월 1–31일", "fullTime": "메인 상영은 일–목 18:00–22:00, 금·토 및 12월 24–25일 18:00–23:00입니다.\n12월 31일 카운트다운은 23:00–익일 01:00에 별도로 열립니다.", "venue": "동대문디자인플라자(DDP) 일대", "fee": "입장 및 개별 프로그램 안내는 공식 페이지를 확인해 주세요.", "tip": "DDP는 다른 도심 명소보다 호텔에서 거리가 있습니다. 지도 앱에서 이동편과 귀가 경로를 미리 확인해 주세요."},
   "en": {"tag": "A LITTLE FURTHER AFIELD", "area": "DONGDAEMUN", "title": "Seoul Light DDP", "description": "See DDP transformed into an expansive canvas of light and media art.", "date": "Main show 17–31 Dec · follow-up programme 1–31 Jan", "time": "18:00–22:00 · until 23:00 on select nights", "fullDate": "Christmas installations: 11–31 December 2026\nMain projections: 17–31 December\n365 Light Show and regular performances: 1–31 January 2027", "fullTime": "Main projections: Sun–Thu 18:00–22:00. Fri–Sat and 24–25 December 18:00–23:00.\nThe separate countdown runs from 23:00 on 31 December to 01:00 on 1 January.", "venue": "Dongdaemun Design Plaza (DDP)", "fee": "Check the official programme for admission and activity details.", "tip": "DDP is farther from the hotel than the central Seoul stops. Use your map app to plan the trip and the journey back."},
   "ja": {"tag": "少し足をのばして、新しい景色", "area": "東大門", "title": "ソウルライトDDP", "description": "DDPの曲面に広がる光とメディアアートで、特別な冬の夜をお過ごしください。", "date": "メイン上映 12/17–12/31・後続イベント 1/1–1/31", "time": "18:00–22:00・延長日は23:00まで", "fullDate": "クリスマス空間演出：2026年12月11–31日\nメインメディアファサード：12月17–31日\n365ライトショー・常設公演：2027年1月1–31日", "fullTime": "メイン上映は日–木 18:00–22:00、金・土および12月24–25日は18:00–23:00です。\n12月31日のカウントダウンは23:00–翌1:00に別途開催されます。", "venue": "東大門デザインプラザ（DDP）一帯", "fee": "入場および各プログラムの案内は公式ページをご確認ください。", "tip": "DDPは他の都心スポットよりホテルから離れています。地図アプリで行き方と帰りのルートを事前にご確認ください。"},
-  "zh-Hans": {"tag": "走远一点，遇见新风景", "area": "东大门", "title": "首尔之光 DDP", "description": "在DDP曲面上展开的灯光与媒体艺术中，度过特别的冬夜。", "date": "主场放映 12/17–12/31 · 后续活动 1/1–1/31", "time": "18:00–22:00 · 延长日至23:00", "fullDate": "圣诞空间布置：2026年12月11–31日\n主场媒体外墙：12月17–31日\n365灯光秀·常设演出：2027年1月1–31日", "fullTime": "主场放映为周日–周四 18:00–22:00，周五、周六及12月24–25日 18:00–23:00。\n12月31日的跨年倒计时于23:00–次日01:00另行举办。", "venue": "东大门设计广场（DDP）一带", "fee": "入场及各项活动信息请查看官方页面。", "tip": "DDP距离酒店比其他市中心景点远一些。请提前用地图应用确认交通方式和回程路线。"},
-  "zh-Hant": {"tag": "走遠一點，遇見新風景", "area": "東大門", "title": "首爾之光 DDP", "description": "在DDP曲面上展開的燈光與媒體藝術中，度過特別的冬夜。", "date": "主場放映 12/17–12/31 · 後續活動 1/1–1/31", "time": "18:00–22:00 · 延長日至23:00", "fullDate": "聖誕空間佈置：2026年12月11–31日\n主場媒體外牆：12月17–31日\n365燈光秀·常設演出：2027年1月1–31日", "fullTime": "主場放映為週日–週四 18:00–22:00，週五、週六及12月24–25日 18:00–23:00。\n12月31日的跨年倒數於23:00–隔日01:00另行舉辦。", "venue": "東大門設計廣場（DDP）一帶", "fee": "入場及各項活動資訊請查看官方頁面。", "tip": "DDP距離飯店比其他市中心景點遠一些。請事先用地圖App確認交通方式和回程路線。"}
+  "zh-Hans": {"tag": "走远一点，遇见新风景", "area": "东大门", "title": "首尔之光 DDP", "description": "在DDP曲面上展开的灯光与媒体艺术中，度过特别的冬夜。", "date": "主秀：建筑投影 12/17–12/31 · 后续活动 1/1–1/31", "time": "18:00–22:00 · 延长日至23:00", "fullDate": "圣诞空间布置：2026年12月11–31日\n主秀（建筑投影）：12月17–31日\n365灯光秀·常设演出：2027年1月1–31日", "fullTime": "主秀建筑投影为周日–周四 18:00–22:00，周五、周六及12月24–25日 18:00–23:00。\n12月31日的跨年倒计时于23:00–次日01:00另行举办。", "venue": "东大门设计广场（DDP）一带", "fee": "入场及各项活动信息请查看官方页面。", "tip": "DDP距离酒店比其他市中心景点远一些。请提前用地图应用确认交通方式和回程路线。"},
+  "zh-Hant": {"tag": "走遠一點，遇見新風景", "area": "東大門", "title": "首爾之光 DDP", "description": "在DDP曲面上展開的燈光與媒體藝術中，度過特別的冬夜。", "date": "主秀：建築投影 12/17–12/31 · 後續活動 1/1–1/31", "time": "18:00–22:00 · 延長日至23:00", "fullDate": "聖誕空間佈置：2026年12月11–31日\n主秀（建築投影）：12月17–31日\n365燈光秀·常設演出：2027年1月1–31日", "fullTime": "主秀建築投影為週日–週四 18:00–22:00，週五、週六及12月24–25日 18:00–23:00。\n12月31日的跨年倒數於23:00–隔日01:00另行舉辦。", "venue": "東大門設計廣場（DDP）一帶", "fee": "入場及各項活動資訊請查看官方頁面。", "tip": "DDP距離飯店比其他市中心景點遠一些。請事先用地圖App確認交通方式和回程路線。"}
 }
 ],
 "bosingak": {
@@ -417,7 +417,7 @@ window.SITE_DATA = {
   "source": "https://www.junggu.seoul.kr/content.do?cid=1497788789&cmsid=14390&mode=view",
   "ko": {"title": "명동스퀘어 카운트다운", "area": "새해맞이 · 명동", "description": "명동길의 야외무대에서 공연과 자정 카운트다운이 이어집니다.", "fullDate": "2026년 12월 31일–2027년 1월 1일", "fullTime": "시간 추후 공지", "venue": "눈스퀘어 앞 명동 Y광장 야외무대 · 롯데백화점 본점 맞은편", "fee": "관람 안내는 중구의 공식 공지를 확인해 주세요.", "tip": "행사 시간은 중구에서 발표하면 이 페이지에 바로 반영할게요. 길찾기는 야외무대 앞 눈스퀘어 건물로 안내합니다."},
   "en": {"title": "Myeongdong Square Countdown", "area": "NEW YEAR’S EVE · MYEONGDONG", "description": "Welcome the new year with live performances and a midnight countdown on Myeongdong-gil.", "fullDate": "31 December 2026–1 January 2027", "fullTime": "Time to be announced", "venue": "Myeongdong Y Plaza outdoor stage, in front of Noon Square, opposite Lotte Department Store’s main branch", "fee": "See Jung-gu’s official notice for viewing information.", "tip": "We will add the programme times here as soon as Jung-gu announces them. Directions lead to Noon Square, next to the outdoor stage."},
-  "ja": {"title": "明洞スクエア カウントダウン", "area": "年越し・明洞", "description": "明洞通りの野外ステージで、公演と真夜中のカウントダウンが行われます。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "時間は後日発表", "venue": "ヌンスクエア前 明洞Y広場 野外ステージ・ロッテ百貨店本店向かい", "fee": "観覧案内は中区の公式のお知らせをご確認ください。", "tip": "開催時間は中区の発表後、このページにすぐ反映します。行き方は野外ステージ前のヌンスクエアビルを案内します。"},
+  "ja": {"title": "明洞スクエア カウントダウン", "area": "年越し・明洞", "description": "明洞通りの野外ステージで、公演と真夜中のカウントダウンが行われます。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "時間は後日発表", "venue": "NOON SQUARE（ヌーンスクエア）前 明洞Y広場 野外ステージ・ロッテ百貨店本店向かい", "fee": "観覧案内は中区の公式のお知らせをご確認ください。", "tip": "開催時間は中区の発表後、このページにすぐ反映します。行き方は野外ステージ前のNOON SQUARE（ヌーンスクエア）ビルを案内します。"},
   "zh-Hans": {"title": "明洞广场跨年倒计时", "area": "跨年 · 明洞", "description": "在明洞街的露天舞台欣赏演出，并一起进行午夜倒计时。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "时间待公布", "venue": "Noon Square（눈스퀘어）前 明洞Y广场露天舞台 · 乐天百货总店对面", "fee": "观看信息请查看中区官方公告。", "tip": "中区公布活动时间后，我们会立即更新本页面。路线将导航至露天舞台前的 Noon Square 大楼。"},
   "zh-Hant": {"title": "明洞廣場跨年倒數", "area": "跨年 · 明洞", "description": "在明洞街的戶外舞台欣賞演出，並一起進行午夜倒數。", "fullDate": "2026年12月31日–2027年1月1日", "fullTime": "時間待公布", "venue": "Noon Square（눈스퀘어）前 明洞Y廣場戶外舞台 · 樂天百貨總店對面", "fee": "觀看資訊請查看中區官方公告。", "tip": "中區公布活動時間後，我們會立即更新本頁面。路線將導航至戶外舞台前的 Noon Square 大樓。"}
 },
