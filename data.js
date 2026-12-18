@@ -1,6 +1,7 @@
 // Seoul Winter Guide content. Edit this with admin.html, then upload the downloaded data.js to GitHub.
 window.SITE_DATA = {
 "updated": "2026-12-17",
+"analytics": "",
 "heroImage": "assets/hero.jpg",
 "newyearImage": "assets/seoul-skyline.jpg",
 "links": {

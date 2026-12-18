@@ -125,13 +125,30 @@ function showToast(msg){
 async function copyText(value){try{await navigator.clipboard.writeText(value);showToast(words().copied);}catch{showToast(words().copyFailed);}}
 
 document.addEventListener('click',e=>{
-  const lang=e.target.closest('[data-lang]');if(lang){setLanguage(lang.dataset.lang);return;}
+  const lang=e.target.closest('[data-lang]');if(lang){setLanguage(lang.dataset.lang);track('언어변경/'+language,'언어 바꿈: '+LANG_NAMES[language]);return;}
   const filter=e.target.closest('[data-filter]');
   if(filter){currentFilter=filter.dataset.filter;$$('[data-filter]').forEach(b=>{const selected=b.dataset.filter===currentFilter;b.classList.toggle('active',selected);b.setAttribute('aria-pressed',String(selected));});renderEvents();return;}
-  const detail=e.target.closest('[data-event]');if(detail){showEvent(detail.dataset.event,detail);return;}
+  const detail=e.target.closest('[data-event]');if(detail){showEvent(detail.dataset.event,detail);track('행사/'+detail.dataset.event,'행사 상세: '+(openEvent?openEvent.ko.title:detail.dataset.event));return;}
   const copy=e.target.closest('[data-copy]');if(copy){copyText(copy.dataset.copy);return;}
   if(e.target.closest('.dialog-close'))$('#event-dialog').close();
 });
+
+// Visitor counts (GoatCounter, no cookies). Set "analytics" in data.js to the site code, e.g. "midcity-winter".
+const LANG_NAMES={ko:'한국어',en:'English',ja:'日本語','zh-Hans':'简体中文','zh-Hant':'繁體中文'};
+function track(path,title){try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path,title,event:true});}catch{}}
+function startAnalytics(firstLanguage){
+  const code=(window.SITE_DATA&&window.SITE_DATA.analytics||'').trim();
+  if(!code||location.search.includes('preview'))return;
+  window.goatcounter={no_onload:true};
+  const s=document.createElement('script');
+  s.async=true;s.src='https://gc.zgo.at/count.js';
+  s.dataset.goatcounter='https://'+code+'.goatcounter.com/count';
+  s.onload=()=>{
+    try{window.goatcounter.count({path:location.pathname,title:document.title});}catch{}
+    track('언어/'+firstLanguage,'처음 열린 언어: '+LANG_NAMES[firstLanguage]);
+  };
+  document.head.appendChild(s);
+}
 
 if(!site){
   const status=$('#content-status');status.hidden=false;
@@ -142,4 +159,5 @@ if(!site){
   $('.hero-photo').src=site.heroImage;
   $('.newyear-art img').src=site.newyearImage;
   setLanguage(pickLanguage(),false);
+  startAnalytics(language);
 }
