@@ -27,7 +27,7 @@ window.SITE_DATA = {
 },
 "translations": {
 "ko": {
-  "pageTitle": "서울 겨울 가이드 | 호텔 미드시티 명동",
+  "pageTitle": "미드시티 윈터 가이드 · 서울 겨울 가이드 | 호텔 미드시티 명동",
   "skip": "행사 안내 바로가기",
   "navExplore": "겨울 행사", "navNewyear": "새해 카운트다운", "navHotel": "호텔로 돌아가기",
   "heroEyebrow": "미드시티가 전하는 서울의 겨울 가이드",
@@ -84,7 +84,7 @@ window.SITE_DATA = {
   "close": "행사 상세 닫기"
 },
 "en": {
-  "pageTitle": "Seoul Winter Guide | Hotel Midcity Myeongdong",
+  "pageTitle": "Midcity Winter Guide · Seoul Winter Guide | Hotel Midcity Myeongdong",
   "skip": "Skip to the guide",
   "navExplore": "The winter guide", "navNewyear": "New Year's Eve", "navHotel": "Back to the hotel",
   "heroEyebrow": "A LITTLE WINTER GUIDE, FROM MIDCITY",
