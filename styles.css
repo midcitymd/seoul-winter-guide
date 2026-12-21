@@ -110,3 +110,6 @@ text-underline-offset: .22em;
 .cjk:not(.ko) h1,.cjk:not(.ko) h2,.cjk:not(.ko) .event-card h3{word-break:normal;overflow-wrap:anywhere;line-break:strict}
 @media(max-width:560px){:lang(ja) .hero h1{font-size:2.9rem}}
 @media(max-width:370px){:lang(ja) .hero h1{font-size:2.5rem}}
+.crowd-alert{margin-top:1rem;padding:12px 16px;border-left:3px solid var(--burgundy);background:#fffaf2;color:var(--navy);font-size:.875rem;line-height:1.7;border-radius:2px}
+.crowd-alert:empty{display:none}
+.ko .crowd-alert{word-break:keep-all}
